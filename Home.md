@@ -3,7 +3,7 @@ Os presentamos nuestro navegador sobre la calidad de agua y su posible consumo s
 
 ## Menú principal
 Al acceder al navegador, le aparecerá un menú de opciones:
-![Captura de pantalla 2023-05-10 122756 469](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643873/69b222ac-9dbf-4c5c-bbb6-99228174eaa8)
+![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643702/78af9fd5-0ee0-4c8c-9781-81a1cffa0055)
 
 ## Usuario
 Para acceder a la información del navegador, el usuario debe registrarse o si tiene cuenta debe iniciar sesión con el objetivo de obtener la información adecuada o también puede salir del programa.
