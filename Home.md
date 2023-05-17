@@ -29,9 +29,9 @@ Dentro del menú el usuario puede elegir entre buscar la información de una fue
 
 ![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643873/ac3249ce-d03d-4843-9abc-37241b9a7147)
 
-Si el usuario no sabe el nombre de la fuente puede buscar la información por el grado de acidez de la fuente.
+Si el usuario no sabe el nombre de la fuente puede buscar la información por el grado de acidez de la fuente mediante un intervalo de PH.
 
-![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643873/f5560ac8-1ab7-4c34-ab03-be135b68a864)
+![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643702/9e7f9ced-aae9-4ad2-9942-322f6ba96a93)
 
 Otra de las opciones  es que le aparezca una tabla de las fuentes que son potables con toda la información de dichas fuentes. 
 ![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643873/c0b1ce4a-11b7-4d7d-8f3f-f0c1b6931bfb)
