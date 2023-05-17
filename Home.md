@@ -37,13 +37,13 @@ Si el usuario no sabe el nombre de la fuente puede buscar la información por el
 ![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643702/9e7f9ced-aae9-4ad2-9942-322f6ba96a93)
 
 Otra de las opciones  es que le aparezca una tabla de las fuentes que son potables con toda la información de dichas fuentes. 
-![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643702/4eedcacb-c62b-423d-afab-60da2899c54c)
+![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643702/e7c1c3b4-3e03-41af-96be-0e905d013ffe)
 
 También puede obtener que fuentes son las mas y menos acidas.
 ![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643873/1471e1e3-7838-46f1-9d1f-d4d34879e861)
 
 Finalmente la ultima opción es cerrar sesión y crear un fichero en el que analiza la potabilidad desde distintos factores.
-![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643702/e7c1c3b4-3e03-41af-96be-0e905d013ffe)
+![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643702/379901c9-edeb-48df-8a13-1a7495136002)
 
 Por ultimo el usuario puede cerrar sesión y salir del programa. 
 
