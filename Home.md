@@ -44,6 +44,7 @@ También puede obtener que fuentes son las mas y menos acidas.
 
 Finalmente la ultima opción es cerrar sesión y crear un fichero en el que analiza la potabilidad desde distintos factores.
 ![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643702/379901c9-edeb-48df-8a13-1a7495136002)
+Para el fichero hemos utilizado la función reopen para volver abrir el fichero y hemos usado el stdout para no escribir repetidamente el printf y así mediante una función hemos escrito en un fichero.
 
 Por ultimo el usuario puede cerrar sesión y salir del programa. 
 
