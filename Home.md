@@ -21,6 +21,7 @@ El usuario debe introducir su nombre(de usuario) y contraseña correctamente.
 
 
 ##Menú de Principal
+
 Una vez iniciada la sesión le aparece al usuario el siguiente menú de opciones.
 
 ![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643873/e22915b5-0b26-4d17-96d2-4f922d17a5ab)
