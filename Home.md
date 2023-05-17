@@ -1,6 +1,9 @@
 # Water_Flush_Flush
 Os presentamos nuestro navegador sobre la calidad de agua y su posible consumo sobre las fuentes situadas en Madrid, en concreto, en el barrio de Lavapiés, en el mes de Abril del año 2023. 
 
+## Diagrama de flujo
+![Diagrama_flujo](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643873/3e0cf7ab-f694-43ee-87c5-80c639c6f03e)
+
 ## Menú de Inicio
 Al acceder al navegador, le aparecerá un menú de opciones:
 ![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643702/78af9fd5-0ee0-4c8c-9781-81a1cffa0055)
