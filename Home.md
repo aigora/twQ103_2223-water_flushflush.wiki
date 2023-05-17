@@ -1,12 +1,12 @@
 # Water_Flush_Flush
 Os presentamos nuestro navegador sobre la calidad de agua y su posible consumo sobre las fuentes situadas en Madrid, en concreto, en el barrio de Lavapiés, en el mes de Abril del año 2023. 
 
-## Menú principal
+## Menú de Inicio
 Al acceder al navegador, le aparecerá un menú de opciones:
 ![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643702/78af9fd5-0ee0-4c8c-9781-81a1cffa0055)
 
 ## Usuario
-Para acceder a la información del navegador, el usuario debe registrarse o si tiene cuenta debe iniciar sesión con el objetivo de obtener la información adecuada o también puede salir del programa.
+Para acceder a la información del navegador, el usuario debe registrarse , si tiene cuenta debe iniciar sesión o también puede salir del programa.
 
 Si el usuario desea registrarse debe introducir un nombre (de usuario) y una contraseña.
 ![Captura de pantalla 2023-05-10 122958 474](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643873/7c56d6d9-9e49-4422-8efd-01d92f7aa966)
@@ -20,7 +20,7 @@ El usuario debe introducir su nombre(de usuario) y contraseña correctamente.
 ![Captura de pantalla 2023-05-10 122913 470](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643873/4ea4816a-ffad-4c65-acd3-8e760bff8f5d)
 
 
-##Menú de opciones
+##Menú de Principal
 Una vez iniciada la sesión le aparece al usuario el siguiente menú de opciones.
 
 ![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643873/e22915b5-0b26-4d17-96d2-4f922d17a5ab)
