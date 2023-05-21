@@ -29,8 +29,9 @@ Una vez iniciada la sesión le aparece al usuario el siguiente menú de opciones
 ![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643873/e22915b5-0b26-4d17-96d2-4f922d17a5ab)
 
 Dentro del menú el usuario puede elegir entre buscar la información de una fuente  por su nombre.
+![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643813/b473bff1-8447-4b1f-b9ab-59a55dc0ccd2)
 
-![image](https://github.com/aigora/twQ103_2223-water_flushflush/assets/130643873/ac3249ce-d03d-4843-9abc-37241b9a7147)
+
 
 Si el usuario no sabe el nombre de la fuente puede buscar la información por el grado de acidez de la fuente mediante un intervalo de PH.
 
